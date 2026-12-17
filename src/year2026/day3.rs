@@ -1,9 +1,8 @@
 pub fn solve() {
-    let data =
-        std::fs::read_to_string("input.txt").expect("File must be present in the root directory.");
+    let puzzle = crate::utils::load_puzzle();
 
     let mut trees = Vec::new();
-    for (row, line) in data.lines().enumerate() {
+    for (row, line) in puzzle.lines().enumerate() {
         for (col, char) in line.chars().enumerate() {
             if char == '#' {
                 trees.push((row as i32, col as i32));

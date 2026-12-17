@@ -1,11 +1,10 @@
 use std::{cmp::Reverse, collections::HashMap};
 
 pub fn solve() {
-    let data =
-        std::fs::read_to_string("test.txt").expect("File must be present in the root directory.");
+    let puzzle = crate::utils::load_puzzle();
 
     let color_band = HashMap::from([('o', 1), ('y', 2), ('g', 3), ('b', 4), ('v', 5), ('r', 6)]);
-    let mut arranged_path = data.trim().chars().collect::<Vec<_>>();
+    let mut arranged_path = puzzle.trim().chars().collect::<Vec<_>>();
     arranged_path.sort_unstable_by_key(|color| Reverse(color_band[&color]));
 
     let mut step_count = 0;

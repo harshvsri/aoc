@@ -1,3 +1,13 @@
+pub const PATH: &str = if cfg!(debug_assertions) {
+    "test.txt"
+} else {
+    "input.txt"
+};
+
+pub fn load_puzzle() -> String {
+    std::fs::read_to_string(PATH).expect("Failed to read puzzle file")
+}
+
 pub fn gcd(a: u64, b: u64) -> u64 {
     let mut x = a;
     let mut y = b;
