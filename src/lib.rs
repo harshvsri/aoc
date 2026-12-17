@@ -14,3 +14,4 @@ pub mod year2022;
 pub mod year2023; // 50*
 pub mod year2024; // 50*
 pub mod year2025; // 24*
+pub mod year2026;
