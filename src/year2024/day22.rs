@@ -1,7 +1,4 @@
-use std::{
-    collections::{HashMap, HashSet},
-    usize,
-};
+use std::collections::{HashMap, HashSet};
 
 const PRUNE_MODULUS: usize = 16777216;
 const SECRET_GENERATIONS: usize = 2000;

@@ -1,4 +1,4 @@
-use std::{collections::HashMap, fs, i32, iter::zip};
+use std::{collections::HashMap, fs, iter::zip};
 
 fn parse_input() -> (Vec<i32>, Vec<i32>) {
     let content = fs::read_to_string("./input.txt")
